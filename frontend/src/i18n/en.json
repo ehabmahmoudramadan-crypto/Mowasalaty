@@ -1,0 +1,191 @@
+{
+  "app": "Mowasalaty",
+  "nav": {
+    "home": "Home",
+    "wallet": "Wallet",
+    "trips": "Trips",
+    "account": "Account"
+  },
+  "common": {
+    "back": "Back",
+    "pay": "Pay",
+    "fare": "Fare",
+    "live": "Live",
+    "min": "min",
+    "now": "Now",
+    "loading": "Loading…"
+  },
+  "auth": {
+    "tagline": "Your journey, smarter.",
+    "welcomeTitle": "Less waiting. More living.",
+    "welcomeText": "Live bus tracking, one smart wallet, and a faster way to pay.",
+    "getStarted": "Get started",
+    "signIn": "Sign in",
+    "signInTitle": "Good to see you.",
+    "phone": "Mobile number",
+    "password": "Password",
+    "noAccount": "New to Mowasalaty?",
+    "createAccount": "Create account",
+    "createTitle": "Create your account",
+    "fullName": "Full name",
+    "haveAccount": "Already have an account?",
+    "verifyTitle": "Check your messages",
+    "verifyText": "Demo: enter any 6 digits to continue.",
+    "verify": "Verify and continue"
+  },
+  "home": {
+    "greeting": "Good morning",
+    "subtitle": "Your bus is on its way.",
+    "route": "Route",
+    "trackBus": "Track my bus",
+    "viewRoute": "View route and stations",
+    "scanPay": "Scan and pay",
+    "topUp": "Top up"
+  },
+  "track": {
+    "title": "Track your bus",
+    "yourStop": "Your stop",
+    "upcoming": "Upcoming buses",
+    "full": "full"
+  },
+  "stations": {
+    "title": "Stations"
+  },
+  "wallet": {
+    "balance": "Available balance",
+    "topUp": "Top up",
+    "recent": "Recent activity",
+    "topped": "Top-up successful",
+    "empty": "No activity yet.",
+    "topL": "Wallet top-up",
+    "fareL": "Bus fare"
+  },
+  "topup": {
+    "title": "Top up your wallet",
+    "method": "Payment method",
+    "card": "Bank card",
+    "fawry": "Fawry",
+    "mobile": "Mobile wallet",
+    "confirm": "Confirm"
+  },
+  "scan": {
+    "hint": "Show this code at the bus door, or pick your bus below.",
+    "yourCode": "Your travel code (refreshes every 30 seconds)",
+    "pickBus": "Choose your bus"
+  },
+  "done": {
+    "title": "You’re on board.",
+    "ref": "Reference",
+    "time": "Time",
+    "download": "Download receipt",
+    "home": "Back to home"
+  },
+  "card": {
+    "title": "Your smart card",
+    "frozen": "Frozen",
+    "active": "Active",
+    "freeze": "Freeze card",
+    "unfreeze": "Unfreeze card",
+    "hint": "A frozen card can’t be used to pay until you unfreeze it."
+  },
+  "trips": {
+    "spent": "Total spent",
+    "count": "journeys",
+    "empty": "No journeys yet. Scan a bus code to start."
+  },
+  "notif": {
+    "empty": "No notifications yet."
+  },
+  "account": {
+    "card": "Smart card",
+    "notifications": "Notifications",
+    "language": "Language",
+    "dark": "Dark mode",
+    "logout": "Sign out",
+    "thesis": "Graduation project · Digital Egypt Pioneers Initiative"
+  },
+  "driver": {
+    "title": "Move your city.",
+    "subtitle": "Sign in to start your shift.",
+    "signIn": "Sign in to your shift",
+    "wrongRole": "This account is not a driver account.",
+    "hi": "Good morning",
+    "vehicle": "Assigned vehicle",
+    "passengers": "Passengers today",
+    "revenue": "Revenue today",
+    "runsToday": "Trips today",
+    "prepare": "Prepare next trip",
+    "resume": "Resume trip",
+    "readyTitle": "Ready to depart?",
+    "checks": "Pre-trip checks",
+    "c1": "GPS location connected",
+    "c2": "Fare validator ready",
+    "c3": "Vehicle safety confirmed",
+    "start": "Start trip",
+    "inProgress": "Trip in progress",
+    "next": "Next station",
+    "onboard": "On board",
+    "end": "End trip",
+    "doneTitle": "A smooth arrival.",
+    "collected": "Fares collected this trip",
+    "duration": "Duration",
+    "back": "Return to dashboard"
+  },
+  "admin": {
+    "nav": {
+      "overview": "Overview",
+      "passengers": "Passengers",
+      "drivers": "Drivers",
+      "vehicles": "Vehicles",
+      "routes": "Routes and stations",
+      "schedules": "Trips and schedules",
+      "live": "Live fleet",
+      "payments": "Payments",
+      "reports": "Reports"
+    },
+    "tripsToday": "Trips today",
+    "activeVehicles": "Active vehicles",
+    "passengersTotal": "Passengers",
+    "revenueToday": "Revenue today",
+    "occupancy": "Occupancy",
+    "hourly": "Trips by hour",
+    "fleet": "Fleet status",
+    "name": "Name",
+    "phone": "Phone",
+    "card": "Card",
+    "trips": "Trips",
+    "balance": "Balance",
+    "lastTrip": "Last trip",
+    "status": "Status",
+    "active": "Active",
+    "suspended": "Suspended",
+    "license": "License",
+    "vehicle": "Vehicle",
+    "route": "Route",
+    "onTrip": "On trip",
+    "idle": "Idle",
+    "runsToday": "Runs today",
+    "plate": "Plate",
+    "capacity": "Capacity",
+    "driver": "Driver",
+    "maintenance": "Maintenance",
+    "search": "Search…",
+    "stations": "Stations",
+    "fare": "Fare",
+    "departure": "Departure",
+    "onTime": "On time",
+    "delayed": "Delayed",
+    "fares": "Fares today",
+    "topups": "Top-ups today",
+    "ledger": "Transaction ledger",
+    "type": "Type",
+    "amount": "Amount",
+    "ref": "Reference",
+    "date": "Date",
+    "revenue": "Revenue",
+    "last7": "Last 7 days",
+    "revByDay": "Revenue by day",
+    "revByRoute": "Revenue by route",
+    "exportCsv": "Export CSV"
+  }
+}
