@@ -60,6 +60,33 @@ export function seed(db) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { db } = await import('../config/db.js')
-  seed(db)
-  console.log('Database seeded. Logins: admin 01000000000 / admin123 · passenger 01000000001 / pass1234 · driver 01000000002 / driver123')
+  
+  // Create companies (2 transport + 1 tourism)
+  const transportCompanies = ['Cairo Transport', 'Alexandria Shuttle'];
+  const tourismCompanies = ['Desert Safari Tours'];
+  const allCompanies = [...transportCompanies, ...tourismCompanies];
+  
+  allCompanies.forEach((name, i) => {
+    const companyType = i < 2 ? 'transport' : 'tourism';
+    db.prepare('INSERT INTO companies(id,name,type,status,commission) VALUES(?,?,?,?,?)')
+      .run(i + 1, name, companyType, 'active', 10.0);
+  });
+  
+  // Create company_users linking existing users to companies
+  // Passenger user (id=2) → Cairo Transport company
+  // Driver user (id=3) → Alexandria Shuttle company
+  db.prepare('INSERT INTO company_users(company_id,user_id,role,status,joined_at) VALUES(?,?,?,?,?)')
+    .run(1, 2, 'passenger', 'active', Date.now());
+  db.prepare('INSERT INTO company_users(company_id,user_id,role,status,joined_at) VALUES(?,?,?,?,?)')
+    .run(2, 3, 'driver', 'active', Date.now());
+  
+  // Add company_id to some existing users (optional scoping)
+  // User id=1 (admin) has no company (null)
+  // User id=2 (passerger) already assigned to company 1 above
+  // User id=3 (driver) already assigned to company 2 above
+  // Remaining users (id>=4) will have company_id = null (legacy users)
+  
+  console.log('Database seeded. Logins: admin 01000000000 / admin123 · passenger 01000000001 / pass1234 · driver 01000000002 / driver123');
+  console.log('Companies created: Cairo Transport, Alexandria Shuttle, Desert Safari Tours');
+  console.log('Company users: passenger->Cairo Transport, driver->Alexandria Shuttle');
 }

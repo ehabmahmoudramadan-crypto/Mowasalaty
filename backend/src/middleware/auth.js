@@ -27,5 +27,8 @@ export const check = (pw, stored) => {
 }
 export const authUser = (req, db) => {
   const p = verify((req.headers.authorization || '').replace('Bearer ', ''))
-  return p ? db.prepare('SELECT id,name,phone,role,balance,status FROM users WHERE id=?').get(p.id) : null
+  if (!p) return null
+  // Include company_id for company-level data isolation
+  const user = db.prepare('SELECT id,name,phone,role,balance,status,company_id FROM users WHERE id=?').get(p.id)
+  return user
 }

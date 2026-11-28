@@ -34,6 +34,8 @@ import Schedules from './pages/admin/Schedules'
 import LiveFleet from './pages/admin/LiveFleet'
 import Payments from './pages/admin/Payments'
 import Reports from './pages/admin/Reports'
+import TripSearch from './pages/passenger/TripSearch'
+import BookingConfirm from './pages/passenger/BookingConfirm'
 
 function Guard({ role, loginTo = '/login', children }) {
   const { token, user } = useAuth()
@@ -53,6 +55,8 @@ export default function App() {
 
       <Route path="/app" element={<Guard role="passenger"><PassengerLayout /></Guard>}>
         <Route index element={<Home />} />
+        <Route path="search" element={<TripSearch />} />
+        <Route path="booking-confirm" element={<BookingConfirm />} />
         <Route path="track" element={<TrackBus />} />
         <Route path="stations" element={<RouteStations />} />
         <Route path="wallet" element={<Wallet />} />

@@ -10,6 +10,7 @@ import notifications from './routes/notifications.js'
 import vehicles from './routes/vehicles.js'
 import drivers from './routes/drivers.js'
 import passengers from './routes/passengers.js'
+import booking from './routes/booking.js'
 import payments from './routes/payments.js'
 import reports from './routes/reports.js'
 
@@ -21,7 +22,7 @@ export function createApp(db) {
     table.push({ m, re, keys, roles: b ? a : null, h: b || a })
   }
   const r = { get: add('GET'), post: add('POST') }
-  ;[auth, wallet, trips, routes, live, notifications, vehicles, drivers, passengers, payments, reports].forEach((f) => f(r, db))
+  ;[auth, wallet, trips, routes, live, notifications, vehicles, drivers, passengers, booking, payments, reports].forEach((f) => f(r, db))
 
   return http.createServer(async (req, res) => {
     const send = (s, o) => {
